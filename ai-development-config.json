@@ -1,0 +1,56 @@
+{
+  "ai_model_preference": {
+    "primary_model": "Claude 3.5 Sonnet",
+    "backup_model": "GPT-4o",
+    "use_case": "Scholar App Development",
+    
+    "model_capabilities": {
+      "strengths": [
+        "Complex architecture",
+        "Multi-platform development", 
+        "Database design",
+        "API integration",
+        "UI/UX excellence"
+      ],
+      "specialties": [
+        "Flutter + Laravel",
+        "Real-time systems",
+        "Educational platforms",
+        "Mobile-first design"
+      ]
+    },
+    
+    "development_focus": {
+      "flutter": {
+        "state_management": "Provider/Bloc",
+        "ui_framework": "Material Design 3",
+        "architecture": "Clean Architecture",
+        "testing": "Unit + Widget + Integration"
+      },
+      "laravel": {
+        "api_design": "RESTful",
+        "database": "MySQL with Eloquent",
+        "authentication": "Sanctum",
+        "real_time": "WebSockets/Pusher"
+      }
+    },
+    
+    "project_goals": {
+      "primary": "School Management System",
+      "features": [
+        "Teacher attendance tracking",
+        "Student management",
+        "Timetable scheduling",
+        "Admin dashboard",
+        "Real-time notifications"
+      ],
+      "quality_standards": [
+        "Clean code",
+        "Scalable architecture",
+        "Security first",
+        "Performance optimized",
+        "User-friendly UI"
+      ]
+    }
+  }
+}
